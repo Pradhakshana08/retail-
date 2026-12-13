@@ -1,1 +1,1 @@
-retail pulse and sales forecasting 
+retail_pulse and sales forecasting 
